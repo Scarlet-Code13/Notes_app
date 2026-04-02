@@ -9,3 +9,7 @@ package-lock.json
 
 ## dist
 dist
+
+#other
+Dockerfile
+docker-compose.yml
